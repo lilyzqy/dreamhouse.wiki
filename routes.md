@@ -29,6 +29,7 @@
 
 * `POST /api/likes` - like a picture
 * `DELETE /api/likes` - unlike a picture
+
 Note: likes does not include a `GET` route because we will have these routes render the `api/picture/show.json.jbuilder` view. See Sample State.
 
 ### '
@@ -43,4 +44,5 @@ Note: likes does not include a `GET` route because we will have these routes ren
 * `/pictures/:pictureId` - picture show
 * `/projects/new` -create a project
 * `/projects/:projectId` - project show
+
 Note: only designers can create pictures and projects. non-designers will only be allowed to view and like pictures.
