@@ -42,4 +42,5 @@ Note: likes does not include a `GET` route because we will have these routes ren
 * `/pictures/new` - create a picture
 * `/pictures/:pictureId` - picture show
 * `/projects/new` -create a project
+* `/projects/:projectId` - project show
 Note: only designers can create pictures and projects. non-designers will only be allowed to view and like pictures.
