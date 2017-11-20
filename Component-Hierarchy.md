@@ -22,21 +22,46 @@ Note: All other components are rendered inside of MainPage
   * Components:
     * PictureIndexItem
       * State: pictures[:id]
-* ProfileIndexContainer + ChirpIndex
-
-  * Route: /#/users/:userId
-  * State: chirps, users
-  * Components:
-    * ChirpIndexItem
-      * State: chirps[:id], users[:id], ui
-* PictureShowContainer + PictureShow
+* PictureDetailContainer + PictureDetail
 
   * Route: /#/pictures/:pictureId
-  * State: pictures[:id],user[:id],project[:id]
-* PictureFormContainer + PictureForm
+  * State: picture[:id], tags, users
+  * Components:
+    * PictureItem
+      * State: pictures[:id]
+    * PictureInfo
+      * State: picture.project, picture.tags
+    * AuthorInfo
+      * State: picture.owner
 
-  * Route: /#/pictures/new
-  * State:errors.pictureForm
+## User
+* UserProfileContainer + UserProfile
+
+  * Route: /#/users/:userId
+  * State: pictures[:id],user[:id],project[:id]
+
+* DesignerProfileContainer + DesignerProfile
+
+  * Route: /#/users/:userId
+  * Components:
+    *DesignerInfo
+    
+      * State: user[:id]
+    * ProjectIndex 
+
+      * State: user[:id],user.projects
+      * Components:
+        * ProjectIndexItem
+        * State: project[:id]  
+    * ProjectPictures
+
+      * Route: /#users/:userId/projects/:projectId
+      * State: project.pictures
+      * Components:
+        * ProjectPictureItems
+          * State: pictures
+    
+
 ## Session
 
 * SessionFormContainer + SessionForm
