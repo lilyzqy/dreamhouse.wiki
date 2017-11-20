@@ -1,8 +1,8 @@
 Welcome to the dreamhouse wiki!
 
-* 
-* MVP list
-* routes
-* Sample Sate
-* schema
-* Wireframes
+* [Component Hierarchy](https://github.com/lilyzqy/dreamhouse/wiki/Component-Hierarchy)
+* [MVP list](https://github.com/lilyzqy/dreamhouse/wiki/MVP-list)
+* [routes](https://github.com/lilyzqy/dreamhouse/wiki/routes)
+* [Sample State](https://github.com/lilyzqy/dreamhouse/wiki/Sample-State)
+* [schema](https://github.com/lilyzqy/dreamhouse/wiki/schema)
+* [Wireframes](https://github.com/lilyzqy/dreamhouse/wiki/Wireframes)
