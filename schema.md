@@ -51,7 +51,7 @@
 | `created_at`  |  datetime         | not null |
 | `updated_at`  |  datetime         | not null |
 
-* user_id references users
-* picture_id references pictures
-* project_id references projects
-* index on [:project_id, :user_id], unique: true
+* `user_id` references users
+* `picture_id` references pictures
+* `project_id` references projects
+* index on `[:project_id, :user_id], unique: true`
