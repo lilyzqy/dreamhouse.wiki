@@ -8,6 +8,7 @@
 
 * `GET /api/users` - returns the user profile with all the favorited pictures 
 * `POST /api/users` - sign up
+* `PATCH /api/users/:id` - update user
 ### `session`
 
 * `POST /api/session` - log in
