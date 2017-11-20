@@ -33,6 +33,7 @@
         email:'lslls@kmail.com',
         image_url: 'http://pandapic.com/oskk/snsoabnd.jpg',
         designer: true,
+        liked_pictures: [12,23,33,37,45,55,67,84,99],
         projects:{
           1:{
             id: 1,
