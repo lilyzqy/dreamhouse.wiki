@@ -33,8 +33,20 @@
         email:'lslls@kmail.com',
         image_url: 'http://pandapic.com/oskk/snsoabnd.jpg',
         designer: true,
-        pictures:[1,2,5,10,55,56,57,58]
-        projects:[1,2,3]
+        projects:{
+          1:{
+            id: 1,
+            state: "CA",
+            city: "napa",
+            pictures: [3,4,5,6]
+          }
+          2:{
+            id: 2,
+            state: "CA",
+            city: "San Francisco",
+            pictures: [15,16,17,18,20]
+          }
+        }
       }
     }
     tags:{
@@ -45,6 +57,10 @@
       2: {
         id:2,
         name: 'Traditional'
+      }
+      3: {
+        id: 3,
+        name: 'Backplash'
       }
     }
     errors: {
