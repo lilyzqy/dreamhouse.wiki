@@ -8,7 +8,7 @@
         owner_id: 2,
         project_id: 1,
         likes: 2456,
-        tags: [1,4,5,8,10]
+        tag_ids: [1,4,5,8,10]
       }
       2:{
         id: 2,
@@ -16,7 +16,7 @@
         owner_id: 2,
         project_id: 1,
         likes: 3455,
-        tags: [1,3,6]
+        tag_ids: [1,3,6]
       }
       3:{
         id:3,
@@ -24,7 +24,7 @@
         owner_id: 1,
         project_id: 1,
         likes: 255,
-        tags: [1,6]
+        tag_ids: [1,6]
       }
     }
     users:{
@@ -33,19 +33,19 @@
         email:'lslls@kmail.com',
         image_url: 'http://pandapic.com/oskk/snsoabnd.jpg',
         designer: true,
-        liked_pictures: [12,23,33,37,45,55,67,84,99],
+        liked_picture_ids: [12,23,33,37,45,55,67,84,99],
         projects:{
           1:{
             id: 1,
             state: "CA",
             city: "napa",
-            pictures: [3,4,5,6]
+            picture_ids: [3,4,5,6]
           }
           2:{
             id: 2,
             state: "CA",
             city: "San Francisco",
-            pictures: [15,16,17,18,20]
+            picture_ids: [15,16,17,18,20]
           }
         }
       }
