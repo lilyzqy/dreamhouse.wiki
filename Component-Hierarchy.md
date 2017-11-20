@@ -13,7 +13,7 @@
     * State: session
 Note: All other components are rendered inside of MainPage
 
-Chirps
+Pictures
 
 ChirpIndexContainer + ChirpIndex
 
