@@ -15,6 +15,7 @@
 
 ### `pictures`
 | column name   |    data type      |  details |
+|---------------|:-----------------:|---------:|
 | `id`          |  integer          | not null,primary key |
 | `image_url`   |  string           | not null |
 | `user_id`     |  integer          | not null,indexed |
@@ -34,6 +35,7 @@
 
 ### `likes`
 | column name   |    data type      |  details |
+|---------------|:-----------------:|---------:|
 | `id`          |  integer          | not null,primary key |
 | `user_id`     |  integer          | not null,indexed |
 | `picture_id`  |  integer          | not null,indexed |
@@ -42,6 +44,7 @@
 
 ### `tags`
 | column name   |    data type      |  details |
+|---------------|:-----------------:|---------:|
 | `id`          |  integer          | not null,primary key |
 | `name`        |  string           | not null |
 | `picture_id`  |  integer          | not null,indexed |
