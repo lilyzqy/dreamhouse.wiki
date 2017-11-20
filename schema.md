@@ -6,7 +6,6 @@
 | `id`          |  integer          | not null,primary key |
 | `email`       |  string           | not null,indexed,unique |
 | `username`    |  string           | optional |
-| `liked_picture_id`  |  integer      | optional |
 | `image_url`   |  string           | optional |
 | `password_digest`    |  string    | not null |
 | `session_token` |  string         | not null |
