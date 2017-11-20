@@ -1,36 +1,44 @@
 # Routes
 ## HTML
 
-* GET / StaticPagesController#root
+* `GET /` `StaticPagesController#root`
 ## API Endpoints
 
 ### `users`
 
-GET /api/users - returns the user information for the User Search feature
-POST /api/users - sign up
-session
+* `GET /api/users` - returns the user profile with all the favorited pictures 
+* `POST /api/users` - sign up
+### `session`
 
-POST /api/session - log in
-DELETE /api/session - log out
-chirps
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+### `pictures`
 
-GET /api/chirps - returns relevant chirps (filtered by data/params)
-GET /api/chirps/:id - returns chirp
-POST /api/chirps - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
-likes
+* `GET /api/pictures` - returns relevant pictures
+* `GET /api/pictures/:id `- returns picture details
+* `POST /api/picture` - creates a picture
+* `DELETE /api/pictures/:id` - remove a picture
+### `projects`
 
-POST /api/likes - like a chirp
-DELETE /api/likes - unlike a chirp
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
+* `GET /api/users/:userId/projects` - returns all projects of this user
+* `GET /api/users/:userId/projects/:id `- returns pictures in this project
+* `POST /api/project` - creates a project
+* `DELETE /api/projects/:id` - remove a project
+### `favorites`
 
-Frontend Routes
+* `POST /api/likes` - like a picture
+* `DELETE /api/likes` - unlike a picture
+Note: likes does not include a `GET` route because we will have these routes render the `api/picture/show.json.jbuilder` view. See Sample State.
 
-/login
-/signup
-/feed - chirp feed, homepage
-/users/:userId - user profile
-/chirps/new - create a chirp
-/chirps/:chirpId - chirp show
-/chirps/:chirpId/edit - update a chirp
+### '
+
+## Frontend Routes
+
+* `/login`
+* `/signup`
+* `/home` - homepage
+* `/users/:userId` - user profile
+* `/pictures/new` - create a picture
+* `/pictures/:pictureId` - picture show
+* `/projects/new` -create a project
+Note: only designers can create pictures and projects. non-designers will only be allowed to view and like pictures.
