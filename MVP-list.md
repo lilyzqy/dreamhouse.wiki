@@ -1,31 +1,31 @@
-# MVP List
-### Dreamhouse, a Flickr clone, is a social media application that allows users to publicly share their pictures of projects they designed and can be viewed and liked by other users.
+## MVP List
+Dreamhouse, a Flickr clone, is a social media application that allows users to publicly share their pictures of projects they designed and can be viewed and liked by other users.
 
-## 1.  New account creation, login, and guest/demo login
+###  1.  New account creation, login, and guest/demo login
 
-## 2. A production README
+### 2. A production README
 
-## 3. Hosting on Heroku
+### 3. Hosting on Heroku
 
-## 4. Pictures
+### 4. Pictures
 
 * Users can create, view , and delete pictures
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-## 5. Project
+### 5. Project
 
 * Pictures can be organized into projects
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-## 6. Favorites
+### 6. Favorites
 
 * Users can 'like' pictures, the pictures the user liked will be collected in user's profile page
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-## 7. Tags
+### 7. Tags
 
 * Picture will have tags set by creator which will be the keyword for user to search on
 * Adequate styling
