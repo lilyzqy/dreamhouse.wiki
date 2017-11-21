@@ -40,7 +40,7 @@
 * `user_id` references users
 
 
-### `likes`
+### `favorites`
 | column name   |    data type      |  details |
 |---------------|:-----------------:|---------:|
 | `id`          |  integer          | not null,primary key |
