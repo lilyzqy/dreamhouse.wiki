@@ -57,12 +57,14 @@
     projects:{
       1:{
         id: 1,
+        name: "Yolanda's"
         state: "CA",
         city: "napa",
         picture_ids: [3,4,5,6]
       }
       2:{
         id: 2,
+        name: "DownTownSF"
         state: "CA",
         city: "San Francisco",
         picture_ids: [15,16,17,18,20]
