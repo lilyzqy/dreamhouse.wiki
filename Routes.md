@@ -6,7 +6,8 @@
 
 ### `users`
 
-* `GET /api/users` - returns the user profile with all the favorited pictures 
+* `GET /api/users` - returns all users
+* `GET /api/users/:id` - returns the user information
 * `POST /api/users` - sign up
 * `PATCH /api/users/:id` - update user
 ### `session`
