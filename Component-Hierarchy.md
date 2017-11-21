@@ -39,10 +39,6 @@ Note: All other components are rendered inside of MainPage
 
   * Route: /#/users/:userId
   * State: pictures[:id],user[:id],project[:id]
-
-* DesignerProfileContainer + DesignerProfile
-
-  * Route: /#/users/:userId
   * Components:
     *DesignerInfo
     
@@ -60,7 +56,18 @@ Note: All other components are rendered inside of MainPage
       * Components:
         * ProjectPictureItems
           * State: pictures
-    
+    *UserFavPictures
+       
+      * Route: /#users/:userId/favs
+      * State: pictures
+      * Components:
+        * TagsNav
+          * State: tags
+        * FavPictureIndex
+          * State: pictures
+          * Components:
+            * FavPictureIndexItems
+              * State: picture[:id] 
 
 ## Session
 
