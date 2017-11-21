@@ -57,8 +57,17 @@
 |---------------|:-----------------:|---------:|
 | `id`          |  integer          | not null,primary key |
 | `name`        |  string           | not null |
+| `created_at`  |  datetime         | not null |
+| `updated_at`  |  datetime         | not null |
+
+### `taggings`
+| column name   |    data type      |  details |
+|---------------|:-----------------:|---------:|
+| `id`          |  integer          | not null,primary key |
+| `tag_id`      |  integer          | not null,indexed |
 | `picture_id`  |  integer          | not null,indexed |
 | `created_at`  |  datetime         | not null |
 | `updated_at`  |  datetime         | not null |
 
+* `tag_id` references tags
 * `picture_id` references pictures
