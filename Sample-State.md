@@ -30,6 +30,7 @@
     users:{
       1:{
         id: 1,
+        username: 'Racheal Luis'
         email:'lslls@kmail.com',
         image_url: 'http://pandapic.com/oskk/snsoabnd.jpg',
         designer: true,
