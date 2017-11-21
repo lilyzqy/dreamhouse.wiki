@@ -40,6 +40,7 @@ Note: likes does not include a `GET` route because we will have these routes ren
 * `/signup`
 * `/home` - homepage
 * `/users/:userId` - user profile
+* `/users/:userId/edit` - edit user profile
 * `/pictures/new` - create a picture
 * `/pictures/:pictureId` - picture show
 * `/projects/new` -create a project
