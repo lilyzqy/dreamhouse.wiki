@@ -5,7 +5,7 @@
 |---------------|:-----------------:|---------:|
 | `id`          |  integer          | not null,primary key |
 | `email`       |  string           | not null,indexed,unique |
-| `username`    |  string           | not null,unique |
+| `username`    |  string           | not null,indexed,unique |
 | `image_url`   |  string           | not null |
 | `designer`    |  boolean          | not null |
 | `password_digest`    |  string    | not null |
