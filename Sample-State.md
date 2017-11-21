@@ -34,20 +34,7 @@
         image_url: 'http://pandapic.com/oskk/snsoabnd.jpg',
         designer: true,
         liked_picture_ids: [12,23,33,37,45,55,67,84,99],
-        projects:{
-          1:{
-            id: 1,
-            state: "CA",
-            city: "napa",
-            picture_ids: [3,4,5,6]
-          }
-          2:{
-            id: 2,
-            state: "CA",
-            city: "San Francisco",
-            picture_ids: [15,16,17,18,20]
-          }
-        }
+        project_ids:[1,2]
       }
     }
     tags:{
@@ -62,6 +49,20 @@
       3: {
         id: 3,
         name: 'Backplash'
+      }
+    }
+    projects:{
+      1:{
+        id: 1,
+        state: "CA",
+        city: "napa",
+        picture_ids: [3,4,5,6]
+      }
+      2:{
+        id: 2,
+        state: "CA",
+        city: "San Francisco",
+        picture_ids: [15,16,17,18,20]
       }
     }
     errors: {
