@@ -23,6 +23,10 @@
 | `created_at`  |  datetime         | not null |
 | `updated_at`  |  datetime         | not null |
 
+* `user_id` references users
+* `project_id` references projects
+* index on `[:project_id, :user_id], unique: true`
+
 ### `projects`
 | column name   |    data type      |  details |
 |---------------|:-----------------:|---------:|
@@ -33,6 +37,9 @@
 | `created_at`  |  datetime         | not null |
 | `updated_at`  |  datetime         | not null |
 
+* `user_id` references users
+
+
 ### `likes`
 | column name   |    data type      |  details |
 |---------------|:-----------------:|---------:|
@@ -41,6 +48,9 @@
 | `picture_id`  |  integer          | not null,indexed |
 | `created_at`  |  datetime         | not null |
 | `updated_at`  |  datetime         | not null |
+
+* `user_id` references users
+* `picture_id` references pictures
 
 ### `tags`
 | column name   |    data type      |  details |
@@ -51,7 +61,4 @@
 | `created_at`  |  datetime         | not null |
 | `updated_at`  |  datetime         | not null |
 
-* `user_id` references users
 * `picture_id` references pictures
-* `project_id` references projects
-* index on `[:project_id, :user_id], unique: true`
