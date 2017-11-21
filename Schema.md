@@ -31,6 +31,7 @@
 | column name   |    data type      |  details |
 |---------------|:-----------------:|---------:|
 | `id`          |  integer          | not null,primary key |
+| `name`        |  string           | not null |
 | `state`       |  string           | not null |
 | `city`        |  string           | not null |
 | `user_id`     |  integer          | not null,indexed |
