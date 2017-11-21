@@ -17,7 +17,7 @@
 
 * `GET /api/pictures` - returns relevant pictures
 * `GET /api/pictures/:id `- returns picture details
-* `POST /api/picture` - creates a picture
+* `POST /api/pictures` - creates a picture
 * `DELETE /api/pictures/:id` - remove a picture
 ### `projects`
 
