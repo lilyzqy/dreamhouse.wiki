@@ -25,7 +25,8 @@
 
 * `user_id` references users
 * `project_id` references projects
-* index on `[:project_id, :user_id], unique: true`
+* index on `:image_url, unique: true`
+
 
 ### `projects`
 | column name   |    data type      |  details |
