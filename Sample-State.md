@@ -8,7 +8,8 @@
         owner_id: 2,
         project_id: 1,
         likes: 2456,
-        tag_ids: [1,4,5,8,10]
+        tag_ids: [1,4,5,8,10],
+        liked_by_current_user: true
       }
       2:{
         id: 2,
@@ -16,7 +17,8 @@
         owner_id: 2,
         project_id: 1,
         likes: 3455,
-        tag_ids: [1,3,6]
+        tag_ids: [1,3,6],
+        liked_by_current_user: false
       }
       3:{
         id:3,
@@ -24,7 +26,8 @@
         owner_id: 1,
         project_id: 1,
         likes: 255,
-        tag_ids: [1,6]
+        tag_ids: [1,6],
+        liked_by_current_user: false
       }
     }
     users:{
@@ -34,7 +37,6 @@
         email:'lslls@kmail.com',
         image_url: 'http://pandapic.com/oskk/snsoabnd.jpg',
         designer: true,
-        liked_picture_ids: [12,23,33,37,45,55,67,84,99],
         project_ids:[1,2]
       }
     }
@@ -66,16 +68,17 @@
         picture_ids: [15,16,17,18,20]
       }
     }
-    errors: {
+  }
+  errors: {
     login: ["Incorrect username/password combination"],
     pictureForm: ["At least choose one tag"],
-    },
-    session: {
-      currentUser: {
-        id: 17,
-        email: "hwwk@hotmail.com",
-        image_url: "https://www.pixabay.com/photo/kxksksk.jpg"
-      }
+  },
+  session: {
+    currentUser: {
+      id: 17,
+      username: "Leo Smith"
+      email: "hwwk@hotmail.com",
+      image_url: "https://www.pixabay.com/photo/kxksksk.jpg"
     }
   }
 }
