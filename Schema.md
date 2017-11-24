@@ -22,7 +22,6 @@
 | `created_at`  |  datetime         | not null |
 | `updated_at`  |  datetime         | not null |
 
-* `user_id` references users
 * `project_id` references projects
 * index on `:image_url, unique: true`
 
