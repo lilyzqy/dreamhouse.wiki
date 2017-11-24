@@ -18,7 +18,6 @@
 |---------------|:-----------------:|---------:|
 | `id`          |  integer          | not null,primary key |
 | `image_url`   |  string           | not null,indexed |
-| `user_id`     |  integer          | not null,indexed |
 | `project_id`  |  integer          | not null,indexed |
 | `created_at`  |  datetime         | not null |
 | `updated_at`  |  datetime         | not null |
