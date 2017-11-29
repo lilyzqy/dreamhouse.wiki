@@ -1,6 +1,6 @@
 Welcome to the dreamhouse wiki!
 
-[Dreamhouse Live](https://www.appacademy.io)
+[Dreamhouse Live](https://dreamhousesf.herokuapp.com)
 * [Component Hierarchy](https://github.com/lilyzqy/dreamhouse/wiki/Component-Hierarchy)
 * [MVP list](https://github.com/lilyzqy/dreamhouse/wiki/MVP-list)
 * [Routes](https://github.com/lilyzqy/dreamhouse/wiki/routes)
