@@ -21,13 +21,13 @@ Dreamhouse, a Flickr clone, is a social media application that allows users to p
 * Adequate and appropriate seeds to demonstrate the feature
 ### 6. Favorites
 
-* Users can 'favorite' pictures, the pictures the user favorited will be collected in user's profile page
+* Users can 'favorite' and 'unfavorite' pictures through the button on the picture 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 7. Tags
+### 7. Profile
 
-* Picture will have tags set by creator which will be the keyword for user to search on
+* User profile will show the pictures the user favorited and also the projects of the user if he/she is a designer.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
