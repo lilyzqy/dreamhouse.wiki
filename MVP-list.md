@@ -7,18 +7,20 @@ Dreamhouse, a Flickr clone, is a social media application that allows users to p
 
 ### 3. Hosting on Heroku
 
-### 4. Pictures
+### 4. Project
 
-* Users can create, view , and delete pictures
+* Users who is designer can create, view , and delete projects
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 5. Project
 
-* Pictures can be organized into projects
+### 5. Pictures
+
+* Users can create, view , and delete pictures inside their project
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+
 ### 6. Favorites
 
 * Users can 'favorite' and 'unfavorite' pictures through the button on the picture 
